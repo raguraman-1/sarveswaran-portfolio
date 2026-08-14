@@ -1,0 +1,475 @@
+/* =====================================================
+   ABOUT PAGE
+===================================================== */
+
+.about-page {
+  min-height: 100vh;
+
+  padding: 80px 7% 100px;
+
+  background:
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(8, 185, 245, 0.08),
+      transparent 35%
+    ),
+    #061722;
+
+  color: #ffffff;
+}
+
+
+/* =====================================================
+   ABOUT HEADING
+===================================================== */
+
+.about-hero {
+  max-width: 1100px;
+
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+
+.about-heading {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+}
+
+
+.about-small-title {
+  margin: 0 0 12px;
+
+  color: #08b9f5;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
+}
+
+
+.about-heading h1 {
+  margin: 0;
+
+  font-size: clamp(48px, 6vw, 76px);
+
+  line-height: 1;
+
+  font-weight: 800;
+
+  letter-spacing: -3px;
+
+  color: #ffffff;
+}
+
+
+.about-heading h1 span {
+  color: #08b9f5;
+}
+
+
+.about-heading-line {
+  width: 70px;
+
+  height: 3px;
+
+  margin-top: 22px;
+
+  border-radius: 10px;
+
+  background: #08b9f5;
+
+  box-shadow:
+    0 0 18px rgba(8, 185, 245, 0.45);
+}
+
+
+.about-intro {
+  max-width: 680px;
+
+  margin: 28px auto 0;
+
+  color: #b8c8d0;
+
+  font-size: 16px;
+
+  line-height: 1.8;
+}
+
+
+/* =====================================================
+   MAIN ABOUT CONTENT
+===================================================== */
+
+.about-content {
+  max-width: 1200px;
+
+  margin: 90px auto 0;
+
+  display: grid;
+
+  grid-template-columns: 1.15fr 0.85fr;
+
+  gap: 80px;
+
+  align-items: center;
+}
+
+
+/* =====================================================
+   STORY
+===================================================== */
+
+.about-story {
+  max-width: 650px;
+}
+
+
+.section-label {
+  margin: 0 0 14px;
+
+  color: #08b9f5;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+
+.about-story h2 {
+  margin: 0 0 28px;
+
+  font-size: clamp(32px, 4vw, 48px);
+
+  line-height: 1.1;
+
+  letter-spacing: -2px;
+
+  font-weight: 800;
+}
+
+
+.about-story h2 span {
+  color: #08b9f5;
+}
+
+
+.about-story p:not(.section-label) {
+  margin: 0 0 20px;
+
+  color: #b8c8d0;
+
+  font-size: 15px;
+
+  line-height: 1.8;
+}
+
+
+/* =====================================================
+   INFORMATION CARDS
+===================================================== */
+
+.about-info {
+  display: grid;
+
+  grid-template-columns: 1fr;
+
+  gap: 16px;
+}
+
+
+.info-card {
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+
+  padding: 22px;
+
+  border: 1px solid rgba(8, 185, 245, 0.18);
+
+  border-radius: 14px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(8, 185, 245, 0.07),
+      rgba(2, 13, 20, 0.25)
+    );
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+
+.info-card:hover {
+  transform: translateX(6px);
+
+  border-color: rgba(8, 185, 245, 0.55);
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(8, 185, 245, 0.12),
+      rgba(2, 13, 20, 0.35)
+    );
+
+  box-shadow:
+    0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+
+.info-icon {
+  width: 48px;
+
+  height: 48px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border: 1px solid rgba(8, 185, 245, 0.45);
+
+  border-radius: 12px;
+
+  background: rgba(8, 185, 245, 0.06);
+
+  font-size: 21px;
+}
+
+
+.info-card span {
+  display: block;
+
+  margin-bottom: 4px;
+
+  color: #8296a0;
+
+  font-size: 12px;
+
+  font-weight: 500;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+}
+
+
+.info-card h3 {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-size: 15px;
+
+  font-weight: 600;
+}
+
+
+/* =====================================================
+   INTERESTS
+===================================================== */
+
+.about-skills {
+  max-width: 1200px;
+
+  margin: 110px auto 0;
+}
+
+
+.skills-heading {
+  margin-bottom: 35px;
+}
+
+
+.skills-heading h2 {
+  margin: 0;
+
+  font-size: 42px;
+
+  line-height: 1;
+
+  letter-spacing: -2px;
+
+  font-weight: 800;
+}
+
+
+.skills-heading h2 span {
+  color: #08b9f5;
+}
+
+
+.skills-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 18px;
+}
+
+
+.skill-box {
+  min-height: 190px;
+
+  padding: 28px 24px;
+
+  border: 1px solid rgba(8, 185, 245, 0.16);
+
+  border-radius: 14px;
+
+  background: rgba(3, 18, 27, 0.65);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+
+.skill-box:hover {
+  transform: translateY(-6px);
+
+  border-color: rgba(8, 185, 245, 0.5);
+
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+
+.skill-box h3 {
+  margin: 0 0 15px;
+
+  color: #ffffff;
+
+  font-size: 17px;
+
+  line-height: 1.3;
+}
+
+
+.skill-box p {
+  margin: 0;
+
+  color: #91a5ae;
+
+  font-size: 14px;
+
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+
+  .about-page {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+
+  .about-content {
+    grid-template-columns: 1fr;
+
+    gap: 55px;
+  }
+
+
+  .about-story {
+    max-width: 100%;
+  }
+
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+  .about-page {
+    padding: 60px 25px 70px;
+  }
+
+
+  .about-heading h1 {
+    font-size: 50px;
+
+    letter-spacing: -2px;
+  }
+
+
+  .about-intro {
+    font-size: 14px;
+  }
+
+
+  .about-content {
+    margin-top: 65px;
+
+    gap: 45px;
+  }
+
+
+  .about-story h2 {
+    font-size: 34px;
+  }
+
+
+  .about-story p:not(.section-label) {
+    font-size: 14px;
+  }
+
+
+  .info-card {
+    padding: 18px;
+  }
+
+
+  .about-skills {
+    margin-top: 75px;
+  }
+
+
+  .skills-heading h2 {
+    font-size: 36px;
+  }
+
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  .skill-box {
+    min-height: auto;
+  }
+
+}

@@ -1,0 +1,681 @@
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 760px;
+
+  display: flex;
+  align-items: center;
+
+  background: #061722;
+
+  border-radius: 0 0 28px 28px;
+
+  overflow: hidden;
+}
+
+
+/* =====================================================
+   LEFT CONTENT
+===================================================== */
+
+.hero-content {
+  position: relative;
+  z-index: 10;
+
+  width: 48%;
+
+  padding-left: 7%;
+  padding-top: 40px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+
+.intro {
+  margin: 0 0 8px;
+
+  font-size: 22px;
+  font-weight: 600;
+
+  color: #ffffff;
+}
+
+
+.hero-content h1 {
+  margin: 0;
+
+  font-size: clamp(55px, 5vw, 82px);
+
+  line-height: 0.98;
+
+  font-weight: 800;
+
+  letter-spacing: -2px;
+
+  color: #ffffff;
+}
+
+
+.hero-content h2 {
+  margin: 18px 0 14px;
+
+  font-size: 27px;
+
+  color: #08b9f5;
+
+  font-weight: 700;
+}
+
+
+.description {
+  max-width: 520px;
+
+  margin: 0;
+
+  font-size: 16px;
+
+  line-height: 1.6;
+
+  color: #b8c8d0;
+}
+
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.hero-buttons {
+  display: flex;
+
+  gap: 18px;
+
+  margin-top: 30px;
+}
+
+
+.btn {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  height: 48px;
+
+  padding: 0 25px;
+
+  border-radius: 5px;
+
+  text-decoration: none;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+
+.btn.primary {
+  background: #08b9f5;
+
+  color: #02131d;
+
+  border: 1px solid #08b9f5;
+}
+
+
+.btn.primary:hover {
+  background: #ffffff;
+
+  border-color: #ffffff;
+}
+
+
+.btn.secondary {
+  background: transparent;
+
+  color: #08b9f5;
+
+  border: 1px solid #08b9f5;
+}
+
+
+.btn.secondary:hover {
+  background: #08b9f5;
+
+  color: #02131d;
+}
+
+
+/* =====================================================
+   SOCIAL LINKS
+===================================================== */
+
+.social-links {
+  display: flex;
+
+  gap: 15px;
+
+  margin-top: 70px;
+}
+
+
+.social-links a {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #08b9f5;
+
+  border-radius: 50%;
+
+  color: #08b9f5;
+
+  font-size: 16px;
+
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+
+.social-links a:hover {
+  background: #08b9f5;
+
+  color: #061722;
+
+  transform: translateY(-3px);
+}
+
+
+/* =====================================================
+   PROFILE IMAGE AREA
+===================================================== */
+
+/* =====================================================
+   PROFILE IMAGE - SEAMLESS BACKGROUND BLENDING
+===================================================== */
+
+.hero-image {
+  position: absolute;
+
+  right: -20px;
+  bottom: 0;
+
+  width: 62%;
+  height: 90%;
+
+  z-index: 3;
+
+  overflow: hidden;
+
+  pointer-events: none;
+
+  /* IMPORTANT:
+     The whole image area is faded into the hero background.
+  */
+
+  -webkit-mask-image:
+    linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(0,0,0,0.35) 5%,
+      rgba(0,0,0,0.75) 12%,
+      #000000 20%,
+      #000000 82%,
+      rgba(0,0,0,0.75) 92%,
+      rgba(0,0,0,0.35) 97%,
+      transparent 100%
+    );
+
+  mask-image:
+    linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(0,0,0,0.35) 5%,
+      rgba(0,0,0,0.75) 12%,
+      #000000 20%,
+      #000000 82%,
+      rgba(0,0,0,0.75) 92%,
+      rgba(0,0,0,0.35) 97%,
+      transparent 100%
+    );
+}
+
+
+/* =====================================================
+   ACTUAL PROFILE PHOTO
+===================================================== */
+
+.hero-image img {
+  position: absolute;
+
+  right: 0;
+  bottom: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  /*
+     This controls where your person appears.
+
+     Increase 78% → person moves LEFT
+     Decrease 78% → person moves RIGHT
+  */
+  object-position: 78% center;
+
+  display: block;
+
+  user-select: none;
+
+  /*
+     Very subtle grading.
+     Your original photo remains unchanged.
+  */
+  filter:
+    saturate(0.95)
+    contrast(1.04)
+    brightness(0.94);
+}
+
+
+/* =====================================================
+   LEFT SIDE BLENDING
+===================================================== */
+
+.hero-image::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 5;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      to right,
+      #061722 0%,
+      #061722 3%,
+      rgba(6,23,34,0.95) 8%,
+      rgba(6,23,34,0.75) 15%,
+      rgba(6,23,34,0.40) 23%,
+      rgba(6,23,34,0.10) 32%,
+      transparent 42%
+    );
+}
+
+
+/* =====================================================
+   TOP + RIGHT + BOTTOM BLENDING
+===================================================== */
+
+.hero-image::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 6;
+
+  pointer-events: none;
+
+  background:
+
+    /* TOP FADE */
+    linear-gradient(
+      to bottom,
+      #061722 0%,
+      rgba(6,23,34,0.90) 3%,
+      rgba(6,23,34,0.55) 8%,
+      rgba(6,23,34,0.15) 15%,
+      transparent 23%
+    ),
+
+    /* RIGHT FADE */
+    linear-gradient(
+      to left,
+      #061722 0%,
+      rgba(6,23,34,0.85) 3%,
+      rgba(6,23,34,0.45) 8%,
+      rgba(6,23,34,0.15) 14%,
+      transparent 22%
+    ),
+
+    /* BOTTOM FADE */
+    linear-gradient(
+      to top,
+      #061722 0%,
+      rgba(6,23,34,0.90) 3%,
+      rgba(6,23,34,0.60) 8%,
+      rgba(6,23,34,0.20) 15%,
+      transparent 24%
+    );
+}
+
+
+/* =====================================================
+   SOFT BLUE GLOW
+===================================================== */
+
+.hero-image {
+  filter:
+    drop-shadow(
+      0 0 30px
+      rgba(0,150,255,0.12)
+    );
+}
+
+
+/* =====================================================
+   PROFILE IMAGE
+   The actual photo is NOT edited.
+   Only its edges are faded using CSS.
+===================================================== */
+
+.hero-image img {
+  position: absolute;
+
+  right: 0;
+  bottom: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  /*
+     Change this value if you want to move
+     the person horizontally.
+  */
+  object-position: 78% center;
+
+  display: block;
+
+  user-select: none;
+
+  /*
+     Very subtle grading only.
+     The original image itself is NOT changed.
+  */
+  filter:
+    saturate(0.95)
+    contrast(1.02)
+    brightness(0.94);
+
+  /*
+     =================================================
+     IMPORTANT PART
+     =================================================
+
+     This creates a soft transparent fade around
+     ALL edges of the rectangular image.
+
+     Center = visible
+     Edges = gradually transparent
+  */
+
+  -webkit-mask-image:
+    radial-gradient(
+      ellipse 78% 88% at 68% 54%,
+      #000000 30%,
+      rgba(0, 0, 0, 0.98) 48%,
+      rgba(0, 0, 0, 0.82) 63%,
+      rgba(0, 0, 0, 0.55) 75%,
+      rgba(0, 0, 0, 0.25) 88%,
+      transparent 100%
+    );
+
+  mask-image:
+    radial-gradient(
+      ellipse 78% 88% at 68% 54%,
+      #000000 30%,
+      rgba(0, 0, 0, 0.98) 48%,
+      rgba(0, 0, 0, 0.82) 63%,
+      rgba(0, 0, 0, 0.55) 75%,
+      rgba(0, 0, 0, 0.25) 88%,
+      transparent 100%
+    );
+
+  /*
+     Make the mask smooth.
+  */
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+}
+
+
+/* =====================================================
+   EXTRA EDGE BLENDING
+   ===================================================== */
+
+/*
+   This layer removes any remaining hard edge on
+   the LEFT side of the image.
+*/
+
+.hero-image::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  pointer-events: none;
+
+  z-index: 2;
+
+  background:
+    linear-gradient(
+      to right,
+      #061722 0%,
+      rgba(6, 23, 34, 0.95) 3%,
+      rgba(6, 23, 34, 0.65) 10%,
+      rgba(6, 23, 34, 0.20) 20%,
+      transparent 32%
+    );
+}
+
+
+/*
+   TOP + RIGHT + BOTTOM soft blending.
+
+   This is what makes the rectangular photo
+   boundary much less visible.
+*/
+
+.hero-image::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  pointer-events: none;
+
+  z-index: 3;
+
+  background:
+    linear-gradient(
+      to bottom,
+      #061722 0%,
+      rgba(6, 23, 34, 0.70) 5%,
+      transparent 16%,
+      transparent 82%,
+      rgba(6, 23, 34, 0.55) 94%,
+      #061722 100%
+    );
+
+  opacity: 0.75;
+}
+
+
+/* =====================================================
+   SOFT BLUE GLOW BEHIND PERSON
+===================================================== */
+
+.hero-image {
+  filter: drop-shadow(
+    0 0 35px
+    rgba(0, 150, 255, 0.12)
+  );
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1000px) {
+
+  .hero {
+    min-height: 850px;
+  }
+
+  .hero-content {
+    width: 55%;
+
+    padding-left: 6%;
+  }
+
+  .hero-image {
+    width: 60%;
+    height: 60%;
+  }
+
+}
+
+
+@media (max-width: 768px) {
+
+  .hero {
+    min-height: 900px;
+
+    display: block;
+  }
+
+
+  .hero-content {
+    width: auto;
+
+    padding: 100px 30px 0;
+  }
+
+
+  .hero-content h1 {
+    font-size: 52px;
+  }
+
+
+  .hero-content h2 {
+    font-size: 23px;
+  }
+
+
+  .description {
+    max-width: 100%;
+  }
+
+
+  .hero-image {
+    width: 100%;
+
+    height: 50%;
+
+    bottom: 0;
+    right: 0;
+  }
+
+
+  .hero-image img {
+    object-position: 75% center;
+
+    /*
+       Slightly stronger fade on mobile
+       because the image occupies more width.
+    */
+
+    -webkit-mask-image:
+      radial-gradient(
+        ellipse 82% 88% at 70% 55%,
+        #000000 28%,
+        rgba(0, 0, 0, 0.95) 48%,
+        rgba(0, 0, 0, 0.65) 70%,
+        transparent 100%
+      );
+
+    mask-image:
+      radial-gradient(
+        ellipse 82% 88% at 70% 55%,
+        #000000 28%,
+        rgba(0, 0, 0, 0.95) 48%,
+        rgba(0, 0, 0, 0.65) 70%,
+        transparent 100%
+      );
+  }
+
+
+  .social-links {
+    margin-top: 40px;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  .hero-content {
+    padding: 80px 22px 0;
+  }
+
+
+  .hero-content h1 {
+    font-size: 43px;
+
+    letter-spacing: -1px;
+  }
+
+
+  .hero-content h2 {
+    font-size: 20px;
+  }
+
+
+  .description {
+    font-size: 14px;
+  }
+
+
+  .hero-buttons {
+    gap: 10px;
+  }
+
+
+  .btn {
+    padding: 0 18px;
+  }
+
+
+  .hero-image {
+    height: 48%;
+  }
+
+}
