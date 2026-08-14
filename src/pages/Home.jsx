@@ -1,3 +1,5 @@
+import profileImage from "../assets/profile.png";
+
 function Home() {
   return (
     <section className="hero" id="home">
@@ -85,8 +87,8 @@ function Home() {
       <div className="hero-image">
 
         <img
-          src="/profile.png"
-          alt="Raguraman"
+          src={profileImage}
+          alt="Sarveswaran Raguraman"
         />
 
       </div>

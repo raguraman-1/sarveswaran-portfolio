@@ -1,17 +1,16 @@
 import "./Hero.css";
+import profileImage from "../assets/profile.png";
 
 function Hero() {
   return (
     <section className="hero">
-      
+
       {/* Left Content */}
       <div className="hero-content">
 
         <p className="intro">Hi, I'm</p>
 
         <h1>
-          Sarveswaran
-          <br />
           Raguraman
         </h1>
 
@@ -28,17 +27,25 @@ function Hero() {
             Download CV
           </a>
 
-          <a href="#contact" className="btn secondary">
+          <a href="/contact" className="btn secondary">
             Let's Talk
           </a>
         </div>
 
         <div className="social-links">
-          <a href="https://github.com/" target="_blank" rel="noreferrer">
+          <a
+            href="https://github.com/"
+            target="_blank"
+            rel="noreferrer"
+          >
             GitHub
           </a>
 
-          <a href="https://linkedin.com/" target="_blank" rel="noreferrer">
+          <a
+            href="https://linkedin.com/"
+            target="_blank"
+            rel="noreferrer"
+          >
             LinkedIn
           </a>
 
@@ -49,11 +56,10 @@ function Hero() {
 
       </div>
 
-
       {/* Right Image */}
       <div className="hero-image">
         <img
-          src="/src/assets/profile.png"
+          src={profileImage}
           alt="Sarveswaran Raguraman"
         />
       </div>
