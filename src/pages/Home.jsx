@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import profileImage from "../assets/profile.png";
 
 function Home() {
@@ -37,13 +38,13 @@ function Home() {
             <span>↓</span>
           </a>
 
-          <a
-            href="/contact"
+          <Link
+            to="/contact"
             className="btn secondary"
           >
             Let's Talk
             <span>→</span>
-          </a>
+          </Link>
 
         </div>
 

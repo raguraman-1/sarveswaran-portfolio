@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import "./Portpolio.css";
 
 function Portfolio() {
@@ -184,13 +185,13 @@ function Portfolio() {
 
         </div>
 
-        <a
-          href="/#contact"
+        <Link
+          to="/contact"
           className="portfolio-cta-button"
         >
           Let's Talk
           <span>→</span>
-        </a>
+        </Link>
 
       </section>
 

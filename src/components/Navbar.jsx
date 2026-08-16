@@ -1,13 +1,13 @@
-import { NavLink } from "react-router-dom";
+import { NavLink, Link } from "react-router-dom";
 
 function Navbar() {
   return (
     <header className="navbar">
 
       {/* ================= LOGO ================= */}
-      <div className="logo">
+      <Link to="/" className="logo">
         Raguraman<span>.</span>
-      </div>
+      </Link>
 
 
       {/* ================= NAVIGATION ================= */}

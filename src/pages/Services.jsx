@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import "./Services.css";
 
 function Services() {
@@ -156,10 +157,10 @@ function Services() {
           Have a project in mind?
         </p>
 
-        <a href="/contact">
+        <Link to="/contact">
           Let's Work Together
           <span>→</span>
-        </a>
+        </Link>
 
       </div>
 
